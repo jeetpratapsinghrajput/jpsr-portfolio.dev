@@ -295,7 +295,8 @@ export const siteConfig = {
   socials: {
     github: "https://github.com/jeetpratapsinghrajput",
     linkedin: "https://www.linkedin.com/in/jeet-pratap-singh-rajput",
-    x: "https://x.com/selfxiron",
+    x: "https://x.com/0xfox_daemon",
+    xHandle: "@0xfox_daemon",
     email: "jeetpratapsinghrajput.17122006@gmail.com",
     // Drop a PDF at public/resume.pdf and update this to "/resume.pdf"
     resumeUrl: "",

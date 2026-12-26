@@ -242,7 +242,7 @@ export function CommandPalette({
         id: "social-x",
         group: "Socials",
         label: "X (Twitter)",
-        subtitle: "@selfxiron",
+        subtitle: siteConfig.socials.xHandle,
         icon: <XIcon className="size-3.5" />,
         keywords: "x twitter social posts",
         run: () => {
