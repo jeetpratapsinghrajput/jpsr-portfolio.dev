@@ -18,6 +18,7 @@ import {
   Sparkles,
   Sun,
   User,
+  X,
 } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons";
@@ -326,7 +327,7 @@ export function CommandPalette({
           role="dialog"
           aria-modal="true"
           aria-label="Command palette"
-          className="fixed inset-0 z-50 flex items-start justify-center px-4 pt-[14vh]"
+          className="fixed inset-0 z-50 flex items-start justify-center px-3 pt-4 sm:px-4 sm:pt-[14vh]"
         >
           {/* Backdrop */}
           <motion.div
@@ -357,15 +358,23 @@ export function CommandPalette({
                   setSelectedIndex(0);
                 }}
                 placeholder="Jump to a section, run an action..."
-                className="w-full bg-transparent text-sm text-[var(--fg)] placeholder:text-[var(--fg-subtle)] focus:outline-none"
+                className="w-full bg-transparent text-base text-[var(--fg)] placeholder:text-[var(--fg-subtle)] focus:outline-none sm:text-sm"
               />
-              <kbd className="rounded-md border border-[var(--border)] bg-[var(--bg-subtle)] px-1.5 py-0.5 font-mono text-[10px] text-[var(--fg-subtle)]">
+              <kbd className="hidden rounded-md border border-[var(--border)] bg-[var(--bg-subtle)] px-1.5 py-0.5 font-mono text-[10px] text-[var(--fg-subtle)] sm:inline">
                 ESC
               </kbd>
+              <button
+                type="button"
+                onClick={handleClose}
+                aria-label="Close command palette"
+                className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] text-[var(--fg-muted)] sm:hidden cursor-pointer"
+              >
+                <X className="size-4" />
+              </button>
             </div>
 
             {/* Results */}
-            <div className="max-h-[340px] overflow-y-auto p-2">
+            <div className="max-h-[min(60dvh,340px)] overflow-y-auto overscroll-contain p-2">
               {filtered.length === 0 ? (
                 <div className="py-10 text-center font-mono text-xs text-[var(--fg-subtle)]">
                   No matches for &ldquo;{query}&rdquo;
@@ -433,7 +442,7 @@ export function CommandPalette({
 
             {/* Footer Hints */}
             <div className="flex items-center justify-between border-t border-[var(--border)] bg-[var(--bg)]/60 px-4 py-2 font-mono text-[10px] text-[var(--fg-subtle)]">
-              <div className="flex items-center gap-3">
+              <div className="hidden items-center gap-3 sm:flex">
                 <span className="flex items-center gap-1">
                   <kbd className="rounded border border-[var(--border)] px-1 py-0.5">
                     ↑↓
@@ -447,7 +456,8 @@ export function CommandPalette({
                   select
                 </span>
               </div>
-              <span>{siteConfig.domain}</span>
+              <span className="sm:hidden">Tap any item to jump</span>
+              <span className="truncate">{siteConfig.domain}</span>
             </div>
           </motion.div>
         </div>

@@ -123,12 +123,14 @@ export function HeroSection() {
             </AnimatePresence>
           </div>
 
-          <div className="hidden flex-col items-end gap-1 font-mono text-[11px] text-[var(--fg-subtle)] sm:flex">
+          <div className="flex flex-col items-end gap-1 font-mono text-[11px] text-[var(--fg-subtle)]">
             <span className="inline-flex items-center gap-1.5">
-              <MapPin className="size-3" />
+              <MapPin className="size-3 shrink-0" />
               {siteConfig.location}
             </span>
-            <span>@{siteConfig.github.username}</span>
+            <span className="truncate max-w-[190px] sm:max-w-none">
+              @{siteConfig.github.username}
+            </span>
           </div>
         </motion.div>
 
@@ -136,7 +138,7 @@ export function HeroSection() {
         <div className="space-y-2.5">
           <motion.h1
             {...BLUR_FADE(0.08)}
-            className="text-3xl font-bold tracking-tight text-[var(--fg)] sm:text-[2.65rem] sm:leading-[1.08]"
+            className="text-[1.95rem] font-bold leading-[1.12] tracking-tight text-[var(--fg)] sm:text-[2.65rem] sm:leading-[1.08]"
           >
             {siteConfig.name}
             <span className="text-[var(--fg-subtle)]">.</span>
@@ -178,7 +180,7 @@ export function HeroSection() {
             className="h-10"
           />
 
-          <div className="flex items-center gap-1.5 sm:pl-1">
+          <div className="flex w-full items-center gap-1.5 pt-0.5 sm:w-auto sm:pl-1 sm:pt-0">
             {socialLinks.map((item) => (
               <Magnetic key={item.label} strength={0.28}>
                 <a

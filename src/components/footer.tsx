@@ -54,12 +54,12 @@ export function Footer() {
   }, []);
 
   return (
-    <footer className="mt-20 border-t border-[var(--border)] py-8">
+    <footer className="mt-16 border-t border-[var(--border)] pt-8 pb-[max(2rem,env(safe-area-inset-bottom))] sm:mt-20">
       <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
         <div className="flex min-w-0 flex-col gap-1">
-          <p className="text-xs text-[var(--fg-muted)]">
+          <p className="text-xs leading-relaxed text-[var(--fg-muted)]">
             © 2026 {siteConfig.name} ·{" "}
-            <span className="font-mono text-[var(--fg-subtle)]">
+            <span className="font-mono text-[var(--fg-subtle)] whitespace-nowrap">
               {siteConfig.domain}
             </span>
           </p>
@@ -68,16 +68,16 @@ export function Footer() {
           </p>
         </div>
 
-        <div className="flex shrink-0 items-center gap-2.5">
+        <div className="flex w-full items-center justify-between gap-2.5 md:w-auto md:justify-end md:shrink-0">
           <div
-            className="flex items-center gap-2 whitespace-nowrap rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] px-3 py-1.5 font-mono text-[11px] text-[var(--fg-muted)]"
+            className="flex min-w-0 items-center gap-2 whitespace-nowrap rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] px-3 py-1.5 font-mono text-[11px] text-[var(--fg-muted)]"
             suppressHydrationWarning
           >
             <span className="relative flex size-1.5 shrink-0">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex size-1.5 rounded-full bg-emerald-500" />
             </span>
-            <span>
+            <span className="truncate">
               {siteConfig.location} ·{" "}
               <span className="tabular-nums text-[var(--fg)]">{clock}</span>
             </span>
@@ -95,7 +95,7 @@ export function Footer() {
               window.scrollTo({ top: 0, behavior: "smooth" });
             }}
             aria-label="Back to top"
-            className="inline-flex size-8 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] text-[var(--fg-muted)] transition-all hover:-translate-y-0.5 hover:border-[var(--border-strong)] hover:text-[var(--fg)] cursor-pointer"
+            className="inline-flex size-9 shrink-0 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] text-[var(--fg-muted)] transition-all hover:-translate-y-0.5 hover:border-[var(--border-strong)] hover:text-[var(--fg)] sm:size-8 cursor-pointer"
           >
             <ArrowUp className="size-3.5" />
           </button>

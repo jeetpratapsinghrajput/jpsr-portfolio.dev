@@ -152,7 +152,7 @@ export function ExperienceSection() {
             </div>
             {siteConfig.education.map((edu) => (
               <div key={edu.institution} className="mt-3">
-                <div className="flex items-start justify-between gap-2">
+                <div className="flex flex-col items-start justify-between gap-1 sm:flex-row sm:gap-2">
                   <h3 className="text-[13.5px] font-semibold leading-snug text-[var(--fg)]">
                     {edu.degree}
                   </h3>

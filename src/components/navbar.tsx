@@ -69,11 +69,34 @@ export function Navbar({
     setTheme(resolvedTheme === "dark" ? "light" : "dark");
   }
 
+  const navRef = React.useRef<HTMLElement>(null);
+
+  React.useEffect(() => {
+    if (!mobileOpen) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (navRef.current && !navRef.current.contains(e.target as Node)) {
+        setMobileOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileOpen(false);
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [mobileOpen]);
+
   return (
-    <header className="sticky top-4 z-40 px-4">
+    <header
+      ref={navRef}
+      className="sticky top-0 z-40 px-3 pt-[max(0.75rem,env(safe-area-inset-top))] sm:px-4 sm:pt-4"
+    >
       <nav
         aria-label="Primary navigation"
-        className={`mx-auto flex h-12 max-w-[760px] items-center justify-between rounded-full border border-[var(--border)] bg-[var(--pill-bg)] px-2.5 backdrop-blur-xl transition-shadow duration-300 ${
+        className={`mx-auto flex h-12 max-w-[760px] items-center justify-between rounded-full border border-[var(--border)] bg-[var(--pill-bg)] px-2 sm:px-2.5 backdrop-blur-xl transition-shadow duration-300 ${
           scrolled
             ? "shadow-[0_10px_30px_-14px_rgba(0,0,0,0.45)] border-[var(--border-strong)]/80"
             : "shadow-none"
@@ -135,7 +158,7 @@ export function Navbar({
         </div>
 
         {/* Right Controls */}
-        <div className="flex items-center gap-1">
+        <div className="flex items-center gap-1.5 sm:gap-1">
           <button
             type="button"
             onClick={() => {
@@ -143,7 +166,7 @@ export function Navbar({
               onOpenCommandPalette();
             }}
             aria-label="Open command palette"
-            className="inline-flex h-8 items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--bg-subtle)]/70 px-2.5 text-[var(--fg-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--fg)] cursor-pointer"
+            className="inline-flex size-9 items-center justify-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--bg-subtle)]/70 text-[var(--fg-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--fg)] sm:h-8 sm:w-auto sm:px-2.5 cursor-pointer"
           >
             <Search className="size-3.5" />
             <span className="hidden font-mono text-[10px] tracking-tight md:inline">
@@ -155,7 +178,7 @@ export function Navbar({
             type="button"
             onClick={toggleTheme}
             aria-label="Toggle color theme"
-            className="relative inline-flex size-8 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-subtle)]/70 text-[var(--fg-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--fg)] cursor-pointer"
+            className="relative inline-flex size-9 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-subtle)]/70 text-[var(--fg-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--fg)] sm:size-8 cursor-pointer"
           >
             <AnimatePresence mode="wait" initial={false}>
               {mounted && resolvedTheme === "light" ? (
@@ -187,7 +210,7 @@ export function Navbar({
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label="Toggle menu"
             aria-expanded={mobileOpen}
-            className="inline-flex size-8 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-subtle)]/70 text-[var(--fg-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--fg)] sm:hidden cursor-pointer"
+            className="inline-flex size-9 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-subtle)]/70 text-[var(--fg-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--fg)] sm:hidden cursor-pointer"
           >
             {mobileOpen ? (
               <X className="size-3.5" />

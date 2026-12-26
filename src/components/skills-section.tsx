@@ -35,8 +35,8 @@ export function SkillsSection() {
         meta={`${filtered.length} shown`}
       />
 
-      {/* Filter Pills */}
-      <div className="mb-5 flex flex-wrap gap-1.5">
+      {/* Filter Pills — single-line horizontal scroll on mobile, wrapped on sm+ */}
+      <div className="no-scrollbar -mx-1 mb-5 flex flex-nowrap gap-1.5 overflow-x-auto px-1 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0">
         {CATEGORIES.map((category) => {
           const isActive = active === category;
           return (
@@ -47,7 +47,7 @@ export function SkillsSection() {
                 playTick(520, 0.012);
                 setActive(category);
               }}
-              className={`relative rounded-full border px-3 py-1 font-mono text-[11px] transition-colors cursor-pointer ${
+              className={`relative shrink-0 whitespace-nowrap rounded-full border px-3 py-1.5 font-mono text-[11px] transition-colors sm:py-1 cursor-pointer ${
                 isActive
                   ? "border-transparent text-[var(--accent-cta-fg)]"
                   : "border-[var(--border)] bg-[var(--bg-elevated)] text-[var(--fg-muted)] hover:border-[var(--border-strong)] hover:text-[var(--fg)]"

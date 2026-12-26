@@ -25,14 +25,14 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
   }, []);
 
   return (
-    <div className="relative min-h-screen flex flex-col bg-[var(--bg)] text-[var(--fg)]">
+    <div className="relative min-h-dvh flex flex-col bg-[var(--bg)] text-[var(--fg)]">
       <CrosshairBeamBg enabled={bgEnabled} />
       <ScrollProgressBar />
       <Navbar onOpenCommandPalette={() => setPaletteOpen(true)} />
 
       {/* Centered content column with subtle architectural guide rails */}
-      <div className="relative z-10 mx-auto flex w-full max-w-[820px] flex-1 flex-col px-5 sm:border-x sm:border-[var(--border)]/65 sm:px-8">
-        <main className="flex-1 pt-8 pb-4 sm:pt-12">{children}</main>
+      <div className="relative z-10 mx-auto flex w-full max-w-[820px] flex-1 flex-col px-4 sm:border-x sm:border-[var(--border)]/65 sm:px-8">
+        <main className="flex-1 pt-6 pb-4 sm:pt-12">{children}</main>
         <Footer />
       </div>
 

@@ -20,7 +20,8 @@ interface Ripple {
   alpha: number;
 }
 
-const GRID = 36;
+const DESKTOP_GRID = 36;
+const MOBILE_GRID = 44;
 const CURSOR_RADIUS = 165;
 const BEAM_FLARE_RADIUS = 38;
 
@@ -53,6 +54,7 @@ export function CrosshairBeamBg({ enabled = true }: { enabled?: boolean }) {
 
     let width = window.innerWidth;
     let height = window.innerHeight;
+    let grid = width < 640 ? MOBILE_GRID : DESKTOP_GRID;
     let dpr = Math.min(window.devicePixelRatio || 1, 2);
     let rafId = 0;
 
@@ -63,6 +65,7 @@ export function CrosshairBeamBg({ enabled = true }: { enabled?: boolean }) {
     const resize = () => {
       width = window.innerWidth;
       height = window.innerHeight;
+      grid = width < 640 ? MOBILE_GRID : DESKTOP_GRID;
       dpr = Math.min(window.devicePixelRatio || 1, 2);
       canvas.width = Math.floor(width * dpr);
       canvas.height = Math.floor(height * dpr);
@@ -75,18 +78,18 @@ export function CrosshairBeamBg({ enabled = true }: { enabled?: boolean }) {
       themeRef.current === "light" ? "16, 16, 20" : "240, 240, 245";
 
     const snap = (val: number) =>
-      Math.round((val - GRID / 2) / GRID) * GRID + GRID / 2;
+      Math.round((val - grid / 2) / grid) * grid + grid / 2;
 
     const spawnAmbientBeam = () => {
       if (beams.filter((b) => b.ambient).length >= 3) return;
       const horiz = Math.random() > 0.5;
       const dir = Math.random() > 0.5 ? 1 : -1;
       if (horiz) {
-        const rows = Math.max(1, Math.floor(height / GRID));
+        const rows = Math.max(1, Math.floor(height / grid));
         const row = Math.floor(Math.random() * rows);
         beams.push({
           x: dir === 1 ? -70 : width + 70,
-          y: row * GRID + GRID / 2,
+          y: row * grid + grid / 2,
           vx: dir * (2.0 + Math.random() * 1.4),
           vy: 0,
           len: 64 + Math.random() * 48,
@@ -94,10 +97,10 @@ export function CrosshairBeamBg({ enabled = true }: { enabled?: boolean }) {
           ambient: true,
         });
       } else {
-        const cols = Math.max(1, Math.floor(width / GRID));
+        const cols = Math.max(1, Math.floor(width / grid));
         const col = Math.floor(Math.random() * cols);
         beams.push({
-          x: col * GRID + GRID / 2,
+          x: col * grid + grid / 2,
           y: dir === 1 ? -70 : height + 70,
           vx: 0,
           vy: dir * (1.8 + Math.random() * 1.2),
@@ -145,8 +148,8 @@ export function CrosshairBeamBg({ enabled = true }: { enabled?: boolean }) {
       ctx.strokeStyle = `rgba(${rgb}, 0.12)`;
       ctx.lineWidth = 1;
       ctx.beginPath();
-      for (let y = GRID / 2; y < height; y += GRID) {
-        for (let x = GRID / 2; x < width; x += GRID) {
+      for (let y = grid / 2; y < height; y += grid) {
+        for (let x = grid / 2; x < width; x += grid) {
           ctx.moveTo(x - 2.2, y);
           ctx.lineTo(x + 2.2, y);
           ctx.moveTo(x, y - 2.2);
@@ -176,6 +179,7 @@ export function CrosshairBeamBg({ enabled = true }: { enabled?: boolean }) {
     const ambientInterval = window.setInterval(spawnAmbientBeam, 2800);
 
     const onPointerMove = (e: PointerEvent) => {
+      if (e.pointerType === "touch") return;
       pointer.x = e.clientX;
       pointer.y = e.clientY;
       pointer.active = true;
@@ -243,8 +247,8 @@ export function CrosshairBeamBg({ enabled = true }: { enabled?: boolean }) {
 
       // Draw magnetic crosshairs (flaring as cursor, ripples, or beams pass)
       const baseAlpha = isLight ? 0.1 : 0.11;
-      for (let y = GRID / 2; y < height; y += GRID) {
-        for (let x = GRID / 2; x < width; x += GRID) {
+      for (let y = grid / 2; y < height; y += grid) {
+        for (let x = grid / 2; x < width; x += grid) {
           let prox = 0;
           let ox = 0;
           let oy = 0;

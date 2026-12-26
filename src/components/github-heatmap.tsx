@@ -86,16 +86,16 @@ export function GitHubHeatmap({
           </div>
         </div>
 
-        <div className="flex items-center gap-4 font-mono text-[11px] text-[var(--fg-subtle)]">
+        <div className="flex items-center gap-3 font-mono text-[11px] text-[var(--fg-subtle)] sm:gap-4">
           {!data.isFallback && (
             <>
-              <span className="hidden sm:inline">
+              <span>
                 <strong className="font-medium text-[var(--fg)] tabular-nums">
                   {activeDays}
                 </strong>{" "}
-                active days
+                active
               </span>
-              <span className="hidden sm:inline">
+              <span>
                 peak{" "}
                 <strong className="font-medium text-[var(--fg)] tabular-nums">
                   {maxDay}
@@ -108,47 +108,54 @@ export function GitHubHeatmap({
       </div>
 
       {/* Heatmap Grid */}
-      <div className="mt-5 overflow-x-auto pb-1">
-        <div
-          className="grid w-full min-w-[540px] gap-[2px] sm:gap-[2.5px]"
-          style={{
-            gridTemplateColumns: `repeat(${weeks.length}, minmax(0, 1fr))`,
-          }}
-        >
-          {weeks.map((week, wIdx) => (
-            <div key={wIdx} className="flex flex-col gap-[2px] sm:gap-[2.5px]">
-              {week.map((day, dIdx) => {
-                if (day.count < 0) {
+      <div className="relative mt-5">
+        <div className="overflow-x-auto overscroll-x-contain pb-2 sm:pb-1">
+          <div
+            className="grid w-full min-w-[540px] gap-[2px] sm:gap-[2.5px]"
+            style={{
+              gridTemplateColumns: `repeat(${weeks.length}, minmax(0, 1fr))`,
+            }}
+          >
+            {weeks.map((week, wIdx) => (
+              <div key={wIdx} className="flex flex-col gap-[2px] sm:gap-[2.5px]">
+                {week.map((day, dIdx) => {
+                  if (day.count < 0) {
+                    return (
+                      <span
+                        key={`pad-${wIdx}-${dIdx}`}
+                        className="aspect-square w-full rounded-[2px] opacity-0"
+                      />
+                    );
+                  }
                   return (
-                    <span
-                      key={`pad-${wIdx}-${dIdx}`}
-                      className="aspect-square w-full rounded-[2px] opacity-0"
+                    <motion.button
+                      key={day.date}
+                      type="button"
+                      aria-label={`${day.count} contributions on ${day.date}`}
+                      onMouseEnter={() => setHovered(day)}
+                      onMouseLeave={() => setHovered(null)}
+                      onFocus={() => setHovered(day)}
+                      onBlur={() => setHovered(null)}
+                      whileHover={{ scale: 1.35, zIndex: 10 }}
+                      transition={{ type: "spring", stiffness: 500, damping: 24 }}
+                      style={{ backgroundColor: LEVEL_COLORS[day.level] }}
+                      className="relative aspect-square w-full rounded-[2px] border border-[var(--border)]/40 focus:outline-none focus:ring-1 focus:ring-[var(--fg)]"
                     />
                   );
-                }
-                return (
-                  <motion.button
-                    key={day.date}
-                    type="button"
-                    aria-label={`${day.count} contributions on ${day.date}`}
-                    onMouseEnter={() => setHovered(day)}
-                    onMouseLeave={() => setHovered(null)}
-                    onFocus={() => setHovered(day)}
-                    onBlur={() => setHovered(null)}
-                    whileHover={{ scale: 1.5, zIndex: 10 }}
-                    transition={{ type: "spring", stiffness: 500, damping: 24 }}
-                    style={{ backgroundColor: LEVEL_COLORS[day.level] }}
-                    className="relative aspect-square w-full rounded-[2px] border border-[var(--border)]/40 focus:outline-none focus:ring-1 focus:ring-[var(--fg)]"
-                  />
-                );
-              })}
-            </div>
-          ))}
+                })}
+              </div>
+            ))}
+          </div>
         </div>
+        {/* Subtle scroll-affordance fade on narrow mobile screens */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute top-0 right-0 bottom-2 w-8 bg-gradient-to-l from-[var(--bg-elevated)] to-transparent sm:hidden"
+        />
       </div>
 
       {/* Footer readout + legend */}
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] text-[var(--fg-subtle)]">
+      <div className="mt-3 flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] text-[var(--fg-subtle)] sm:mt-4">
         <span className="min-h-[1rem] tabular-nums">
           {hovered ? (
             <>
@@ -159,7 +166,14 @@ export function GitHubHeatmap({
               <span className="text-[var(--fg)]">{hovered.date}</span>
             </>
           ) : (
-            "Hover any cell to inspect daily activity"
+            <>
+              <span className="hidden sm:inline">
+                Hover any cell to inspect daily activity
+              </span>
+              <span className="sm:hidden">
+                Scroll &amp; tap any cell to inspect
+              </span>
+            </>
           )}
         </span>
 

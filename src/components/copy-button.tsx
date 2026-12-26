@@ -69,7 +69,7 @@ export function CopyButton({
     <button
       type="button"
       onClick={handleCopy}
-      className={`inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] px-4 py-2 text-xs font-medium text-[var(--fg-muted)] transition-all hover:border-[var(--border-strong)] hover:text-[var(--fg)] active:scale-[0.97] cursor-pointer ${className}`}
+      className={`inline-flex max-w-full min-w-0 items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] px-4 py-2 text-xs font-medium text-[var(--fg-muted)] transition-all hover:border-[var(--border-strong)] hover:text-[var(--fg)] active:scale-[0.97] cursor-pointer ${className}`}
     >
       <AnimatePresence mode="wait" initial={false}>
         {copied ? (
@@ -79,10 +79,10 @@ export function CopyButton({
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -4 }}
             transition={{ duration: 0.16 }}
-            className="inline-flex items-center gap-1.5 text-emerald-500"
+            className="inline-flex min-w-0 items-center gap-1.5 text-emerald-500"
           >
-            <Check className="size-3.5" />
-            {copiedLabel}
+            <Check className="size-3.5 shrink-0" />
+            <span className="truncate">{copiedLabel}</span>
           </motion.span>
         ) : (
           <motion.span
@@ -91,10 +91,10 @@ export function CopyButton({
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -4 }}
             transition={{ duration: 0.16 }}
-            className="inline-flex items-center gap-1.5"
+            className="inline-flex min-w-0 items-center gap-1.5"
           >
-            <Copy className="size-3.5" />
-            {label}
+            <Copy className="size-3.5 shrink-0" />
+            <span className="truncate">{label}</span>
           </motion.span>
         )}
       </AnimatePresence>

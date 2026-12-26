@@ -76,11 +76,11 @@ export function ProjectsArchiveClient() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search projects or stack..."
-            className="h-10 w-full rounded-xl border border-[var(--border)] bg-[var(--bg-elevated)] pl-10 pr-4 text-sm text-[var(--fg)] placeholder:text-[var(--fg-subtle)] transition-colors focus:border-[var(--border-strong)] focus:outline-none"
+            className="h-11 w-full rounded-xl border border-[var(--border)] bg-[var(--bg-elevated)] pl-10 pr-4 text-base text-[var(--fg)] placeholder:text-[var(--fg-subtle)] transition-colors focus:border-[var(--border-strong)] focus:outline-none sm:h-10 sm:text-sm"
           />
         </div>
 
-        <div className="flex flex-wrap gap-1.5">
+        <div className="no-scrollbar -mx-1 flex flex-nowrap gap-1.5 overflow-x-auto px-1 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0">
           {techOptions.map((tech) => {
             const isActive = activeTech === tech;
             return (
@@ -91,7 +91,7 @@ export function ProjectsArchiveClient() {
                   playTick(500, 0.012);
                   setActiveTech(tech);
                 }}
-                className={`relative rounded-full border px-3 py-1 font-mono text-[11px] transition-colors cursor-pointer ${
+                className={`relative shrink-0 whitespace-nowrap rounded-full border px-3 py-1.5 font-mono text-[11px] transition-colors sm:py-1 cursor-pointer ${
                   isActive
                     ? "border-transparent text-[var(--accent-cta-fg)]"
                     : "border-[var(--border)] bg-[var(--bg-elevated)] text-[var(--fg-muted)] hover:border-[var(--border-strong)] hover:text-[var(--fg)]"

@@ -139,6 +139,21 @@ body {
   animation: cursor-blink 1.05s steps(1) infinite;
 }
 
+/* Hide scrollbars cleanly for horizontal pill strips on mobile */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

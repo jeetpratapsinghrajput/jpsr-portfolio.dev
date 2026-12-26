@@ -156,7 +156,7 @@ export default function HomePage() {
       {/* Contact Card */}
       <section id="contact" className="scroll-mt-24">
         <Reveal>
-          <SpotlightCard className="p-6 sm:p-9" spotlightRadius={360}>
+          <SpotlightCard className="p-5 sm:p-9" spotlightRadius={360}>
             <div className="flex flex-col items-start gap-5">
               <div className="space-y-2">
                 <p className="font-mono text-[10px] font-medium uppercase tracking-[0.18em] text-[var(--fg-subtle)]">
@@ -170,7 +170,7 @@ export default function HomePage() {
                 </p>
               </div>
 
-              <div className="flex flex-wrap items-center gap-2.5 pt-1">
+              <div className="flex w-full flex-wrap items-center gap-2.5 pt-1">
                 <Magnetic strength={0.18}>
                   <a
                     href={`mailto:${siteConfig.socials.email}`}
@@ -185,10 +185,10 @@ export default function HomePage() {
                   value={siteConfig.socials.email}
                   label={siteConfig.socials.email}
                   copiedLabel="Email copied"
-                  className="h-10 font-mono text-[11px]"
+                  className="h-10 max-w-full font-mono text-[11px]"
                 />
 
-                <div className="flex items-center gap-1.5 sm:pl-1">
+                <div className="flex w-full items-center gap-1.5 sm:w-auto sm:pl-1">
                   <a
                     href={siteConfig.socials.github}
                     target="_blank"

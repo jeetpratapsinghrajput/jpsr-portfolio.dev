@@ -55,6 +55,12 @@ export function SpotlightCard({
   const background = useMotionTemplate`radial-gradient(${spotlightRadius}px circle at ${mouseX}px ${mouseY}px, var(--card-spotlight), transparent 72%)`;
 
   function handleMouseMove(e: React.MouseEvent<HTMLElement>) {
+    if (
+      typeof window !== "undefined" &&
+      window.matchMedia("(pointer: coarse)").matches
+    ) {
+      return;
+    }
     const rect = e.currentTarget.getBoundingClientRect();
     mouseX.set(e.clientX - rect.left);
     mouseY.set(e.clientY - rect.top);
@@ -104,6 +110,12 @@ export function Magnetic({
   const springY = useSpring(y, { stiffness: 320, damping: 22, mass: 0.4 });
 
   function handleMouseMove(e: React.MouseEvent<HTMLDivElement>) {
+    if (
+      typeof window !== "undefined" &&
+      window.matchMedia("(pointer: coarse)").matches
+    ) {
+      return;
+    }
     const rect = e.currentTarget.getBoundingClientRect();
     const dx = e.clientX - (rect.left + rect.width / 2);
     const dy = e.clientY - (rect.top + rect.height / 2);
@@ -183,7 +195,7 @@ export function SectionHeader({
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.5 }}
         transition={{ duration: 0.45, delay: 0.04, ease: EASE_OUT_EXPO }}
-        className="text-lg font-semibold tracking-tight text-[var(--fg)] sm:text-xl whitespace-nowrap"
+        className="text-[1.05rem] font-semibold tracking-tight text-[var(--fg)] sm:text-xl whitespace-nowrap"
       >
         {title}
       </motion.h2>
@@ -220,7 +232,7 @@ export function HatchDivider() {
   return (
     <div
       aria-hidden="true"
-      className="hatch-band my-14 h-3 w-full rounded-sm border-y border-[var(--border)] opacity-75 sm:my-16"
+      className="hatch-band my-11 h-3 w-full rounded-sm border-y border-[var(--border)] opacity-75 sm:my-16"
     />
   );
 }

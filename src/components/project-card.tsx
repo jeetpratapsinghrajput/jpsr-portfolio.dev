@@ -92,7 +92,7 @@ export function ProjectCard({ project }: { project: ProjectItem }) {
           </AnimatePresence>
 
           {/* Footer Action Row */}
-          <div className="mt-auto flex items-center justify-between gap-2 pt-5">
+          <div className="mt-auto flex flex-wrap items-center justify-between gap-x-3 gap-y-2 pt-5">
             <div className="flex items-center gap-3 font-mono text-[11px]">
               {project.liveUrl ? (
                 <a
