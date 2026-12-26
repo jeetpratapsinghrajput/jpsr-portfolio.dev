@@ -5,7 +5,7 @@
 I love breaking, tweaking, repairing, and making projects and technology work. I ditched Windows years ago and live on Linux alongside my virtual coding buddies.
 
 <p align="left">
-  <a href="https://jpsr-portfolio.dev"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-jpsr--portfolio.dev-0a0a0a?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://jpsr-portfolio-dev.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-jpsr--portfolio-0a0a0a?style=flat-square&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/jeet-pratap-singh-rajput"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-connect-141417?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="https://x.com/selfxiron"><img alt="X" src="https://img.shields.io/badge/X-@selfxiron-141417?style=flat-square&logo=x&logoColor=white" /></a>
   <a href="mailto:jeetpratapsinghrajput.17122006@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-say%20hello-141417?style=flat-square&logo=gmail&logoColor=white" /></a>
@@ -29,7 +29,7 @@ I love breaking, tweaking, repairing, and making projects and technology work. I
 
 ### `03` Projects
 
-> Featured projects coming soon — check [`jpsr-portfolio.dev`](https://jpsr-portfolio.dev) or browse pinned repositories below.
+> Featured projects coming soon — check [`jpsr-portfolio-dev.vercel.app`](https://jpsr-portfolio-dev.vercel.app) or browse pinned repositories below.
 
 ### `04` Stack
 
@@ -57,4 +57,4 @@ I love breaking, tweaking, repairing, and making projects and technology work. I
 
 ---
 
-<sub>built on linux · matching monochrome aesthetic with <a href="https://jpsr-portfolio.dev">jpsr-portfolio.dev</a></sub>
+<sub>built on linux · matching monochrome aesthetic with <a href="https://jpsr-portfolio-dev.vercel.app">jpsr-portfolio-dev.vercel.app</a></sub>

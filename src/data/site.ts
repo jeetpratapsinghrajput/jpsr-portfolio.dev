@@ -84,11 +84,11 @@ export interface SkillItem {
 export const siteConfig = {
   name: "Jeet Pratap Singh Rajput",
   shortName: "jpsr",
-  domain: "jpsr-portfolio.dev",
-  url: "https://jpsr-portfolio.dev",
-  title: "Jeet Pratap Singh Rajput — Applied AI & Systems",
+  domain: "jpsr-portfolio-dev.vercel.app",
+  url: "https://jpsr-portfolio-dev.vercel.app",
+  title: "Jeet Pratap Singh Rajput — Applied AI Engineer & Systems",
   description:
-    "Applied AI Engineer Intern based in Indore, India. Exploring AI, ML, Robotics, Linux systems, and open-source development.",
+    "Portfolio of Jeet Pratap Singh Rajput (jpsr), Applied AI Engineer Intern & Mechanical Engineering student at SGSITS, Indore. Building AI, ML, Robotics, Linux systems, and open-source tools.",
   avatar: "/avatar.png",
   location: "Indore, India",
   timezone: "Asia/Kolkata",
