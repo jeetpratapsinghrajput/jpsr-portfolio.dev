@@ -226,18 +226,6 @@ export function SectionHeader({
 }
 
 /**
- * Chanhdai-inspired slim diagonal hatch separator between major sections.
- */
-export function HatchDivider() {
-  return (
-    <div
-      aria-hidden="true"
-      className="hatch-band my-11 h-3 w-full rounded-sm border-y border-[var(--border)] opacity-75 sm:my-16"
-    />
-  );
-}
-
-/**
  * Cycling typing role subtitle with blinking terminal cursor.
  */
 export function TypingSubtitle({ roles }: { roles: readonly string[] }) {

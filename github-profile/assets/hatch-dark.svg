@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="12" viewBox="0 0 860 12" fill="none" aria-hidden="true">
-  <defs>
-    <pattern id="h-dark" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="8" stroke="rgba(255,255,255,0.10)" stroke-width="1.2"/>
-    </pattern>
-  </defs>
-  <rect x="0.5" y="0.5" width="859" height="11" rx="2" fill="url(#h-dark)" stroke="rgba(255,255,255,0.14)"/>
-</svg>

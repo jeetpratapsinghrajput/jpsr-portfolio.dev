@@ -47,13 +47,7 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hatch-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hatch-light.svg" />
-    <img alt="" src="./assets/hatch-dark.svg" width="100%" />
-  </picture>
-</p>
+<br />
 
 <p align="center">
   <picture>
@@ -63,13 +57,7 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hatch-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hatch-light.svg" />
-    <img alt="" src="./assets/hatch-dark.svg" width="100%" />
-  </picture>
-</p>
+<br />
 
 <p align="center">
   <picture>
@@ -79,13 +67,7 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hatch-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hatch-light.svg" />
-    <img alt="" src="./assets/hatch-dark.svg" width="100%" />
-  </picture>
-</p>
+<br />
 
 <p align="center">
   <a href="https://jpsr-portfolio-dev.vercel.app/projects">
@@ -97,13 +79,7 @@
   </a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hatch-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hatch-light.svg" />
-    <img alt="" src="./assets/hatch-dark.svg" width="100%" />
-  </picture>
-</p>
+<br />
 
 <p align="center">
   <picture>
@@ -113,13 +89,7 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hatch-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hatch-light.svg" />
-    <img alt="" src="./assets/hatch-dark.svg" width="100%" />
-  </picture>
-</p>
+<br />
 
 <p align="center">
   <picture>
@@ -137,13 +107,7 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hatch-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hatch-light.svg" />
-    <img alt="" src="./assets/hatch-dark.svg" width="100%" />
-  </picture>
-</p>
+<br />
 
 <p align="center">
   <a href="mailto:jeetpratapsinghrajput.17122006@gmail.com">

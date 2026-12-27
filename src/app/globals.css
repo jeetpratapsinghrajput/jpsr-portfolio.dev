@@ -12,7 +12,6 @@
   --border: rgba(11, 11, 12, 0.1);
   --border-strong: rgba(11, 11, 12, 0.22);
   --grid-line: rgba(11, 11, 12, 0.045);
-  --hatch-line: rgba(11, 11, 12, 0.055);
   --card-spotlight: rgba(11, 11, 12, 0.045);
   --pill-bg: rgba(255, 255, 255, 0.78);
   --accent-cta-bg: #0b0b0c;
@@ -34,7 +33,6 @@
   --border: rgba(255, 255, 255, 0.09);
   --border-strong: rgba(255, 255, 255, 0.22);
   --grid-line: rgba(255, 255, 255, 0.04);
-  --hatch-line: rgba(255, 255, 255, 0.05);
   --card-spotlight: rgba(255, 255, 255, 0.065);
   --pill-bg: rgba(12, 12, 14, 0.74);
   --accent-cta-bg: #f4f4f5;
@@ -86,17 +84,6 @@ body {
   background-size: 44px 44px;
   mask-image: radial-gradient(ellipse 80% 72% at 50% 34%, black 22%, transparent 82%);
   -webkit-mask-image: radial-gradient(ellipse 80% 72% at 50% 34%, black 22%, transparent 82%);
-}
-
-/* Chanhdai-inspired diagonal hatch hairline band */
-.hatch-band {
-  background-image: repeating-linear-gradient(
-    -45deg,
-    transparent,
-    transparent 6px,
-    var(--hatch-line) 6px,
-    var(--hatch-line) 7px
-  );
 }
 
 /* Fine blueprint grid inside placeholder project thumbnails */

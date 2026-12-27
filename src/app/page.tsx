@@ -12,7 +12,6 @@ import { GitHubHeatmap } from "@/components/github-heatmap";
 import { CopyButton } from "@/components/copy-button";
 import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons";
 import {
-  HatchDivider,
   Magnetic,
   Reveal,
   SectionHeader,
@@ -47,10 +46,8 @@ export default function HomePage() {
       {/* Hero + 3-Card Bento Status Row */}
       <HeroSection />
 
-      <HatchDivider />
-
       {/* 01 About */}
-      <section id="about" className="scroll-mt-24">
+      <section id="about" className="mt-16 scroll-mt-24 sm:mt-20">
         <SectionHeader index="01" title="About" />
 
         <div className="grid grid-cols-1 gap-4 md:grid-cols-[1.15fr_0.85fr]">
@@ -91,15 +88,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      <HatchDivider />
-
       {/* 02 Experience + Education & Certifications */}
-      <ExperienceSection />
-
-      <HatchDivider />
+      <div className="mt-16 sm:mt-20">
+        <ExperienceSection />
+      </div>
 
       {/* 03 Projects */}
-      <section id="projects" className="scroll-mt-24">
+      <section id="projects" className="mt-16 scroll-mt-24 sm:mt-20">
         <SectionHeader
           index="03"
           title="Projects"
@@ -127,17 +122,13 @@ export default function HomePage() {
         </Reveal>
       </section>
 
-      <HatchDivider />
-
       {/* 04 Skills & Technologies */}
-      <Reveal>
+      <Reveal className="mt-16 sm:mt-20">
         <SkillsSection />
       </Reveal>
 
-      <HatchDivider />
-
       {/* 05 GitHub Activity */}
-      <section id="github" className="scroll-mt-24">
+      <section id="github" className="mt-16 scroll-mt-24 sm:mt-20">
         <SectionHeader
           index="05"
           title="GitHub Activity"
@@ -151,10 +142,8 @@ export default function HomePage() {
         </Reveal>
       </section>
 
-      <HatchDivider />
-
       {/* Contact Card */}
-      <section id="contact" className="scroll-mt-24">
+      <section id="contact" className="mt-16 scroll-mt-24 sm:mt-20">
         <Reveal>
           <SpotlightCard className="p-5 sm:p-9" spotlightRadius={360}>
             <div className="flex flex-col items-start gap-5">
