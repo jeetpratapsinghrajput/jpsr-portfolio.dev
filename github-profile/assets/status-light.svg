@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="106" viewBox="0 0 860 106" fill="none" role="img" aria-label="Status, Building, and Learning">
+  <!-- Card 1: STATUS -->
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="275" height="105" rx="12" fill="#ffffff" stroke="rgba(11,11,12,0.11)"/>
+    <text x="20" y="29" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#787880">STATUS</text>
+    <circle cx="253" cy="25" r="3.5" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="55" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#0b0b0c">Open to opportunities &amp; freelance</text>
+    <text x="20" y="79" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#787880">SGSITS · Indore, India · IST</text>
+  </g>
+
+  <!-- Card 2: BUILDING -->
+  <g transform="translate(292, 0)">
+    <rect x="0.5" y="0.5" width="275" height="105" rx="12" fill="#ffffff" stroke="rgba(11,11,12,0.11)"/>
+    <text x="20" y="29" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#787880">BUILDING</text>
+    <text x="255" y="29" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#787880">{ }</text>
+    <text x="20" y="55" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" fill="#55555b">Local-first AI tools, robotics sim</text>
+    <text x="20" y="76" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" fill="#55555b">experiments &amp; clean dev systems.</text>
+  </g>
+
+  <!-- Card 3: LEARNING -->
+  <g transform="translate(584, 0)">
+    <rect x="0.5" y="0.5" width="275" height="105" rx="12" fill="#ffffff" stroke="rgba(11,11,12,0.11)"/>
+    <text x="20" y="29" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#787880">LEARNING</text>
+    <text x="255" y="29" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#787880">↗</text>
+    <text x="20" y="55" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" fill="#55555b">AI, ML, Robotics, inference</text>
+    <text x="20" y="76" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" fill="#55555b">efficiency &amp; open-source dev.</text>
+  </g>
+</svg>
