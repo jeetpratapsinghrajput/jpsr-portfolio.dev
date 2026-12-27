@@ -8,11 +8,35 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://jpsr-portfolio-dev.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-jpsr--portfolio-0c0c0e?style=flat-square&logo=vercel&logoColor=f4f4f5&labelColor=050505" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/jeet-pratap-singh-rajput"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-connect-0c0c0e?style=flat-square&logo=linkedin&logoColor=f4f4f5&labelColor=050505" /></a>&nbsp;
-  <a href="https://x.com/0xfox_daemon"><img alt="X" src="https://img.shields.io/badge/X-@0xfox__daemon-0c0c0e?style=flat-square&logo=x&logoColor=f4f4f5&labelColor=050505" /></a>&nbsp;
-  <a href="mailto:jeetpratapsinghrajput.17122006@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-say%20hello-0c0c0e?style=flat-square&logo=gmail&logoColor=f4f4f5&labelColor=050505" /></a>
+<p align="left">
+  <a href="https://jpsr-portfolio-dev.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" />
+      <img alt="Visit Portfolio" src="./assets/btn-portfolio-dark.svg" height="34" />
+    </picture>
+  </a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/jeet-pratap-singh-rajput">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
+      <img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" height="34" />
+    </picture>
+  </a>&nbsp;&nbsp;
+  <a href="https://x.com/0xfox_daemon">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-x-light.svg" />
+      <img alt="X — @0xfox_daemon" src="./assets/btn-x-dark.svg" height="34" />
+    </picture>
+  </a>&nbsp;&nbsp;
+  <a href="mailto:jeetpratapsinghrajput.17122006@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" />
+      <img alt="Say Hello via Email" src="./assets/btn-email-dark.svg" height="34" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -23,7 +47,21 @@
   </picture>
 </p>
 
-<br />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hatch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hatch-light.svg" />
+    <img alt="" src="./assets/hatch-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+    <img alt="01 About — Developer Snapshot" src="./assets/about-dark.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -33,20 +71,13 @@
   </picture>
 </p>
 
-<!-- 01 ABOUT -->
-<p align="left">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-01-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/section-01-light.svg" />
-    <img alt="01 About" src="./assets/section-01-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/experience-light.svg" />
+    <img alt="02 Experience — InTacht Labs, Xoidlabs, Education, Certifications" src="./assets/experience-dark.svg" width="100%" />
   </picture>
 </p>
-
-I'm an **Applied AI Engineer Intern** and **Mechanical Engineering** undergrad at **SGSITS, Indore** (`2023 – Present`). What excites me most is digging beneath abstractions — breaking things apart, figuring out how they actually behave, tweaking the knobs, and putting them back together better than before.
-
-I moved off Windows years ago and daily-drive **Arch Linux** with a terminal-first workflow and AI coding buddies. Most of my time sits at the intersection of applied ML, inference efficiency, robotics, and open-source engineering.
-
-<br />
 
 <p align="center">
   <picture>
@@ -56,24 +87,15 @@ I moved off Windows years ago and daily-drive **Arch Linux** with a terminal-fir
   </picture>
 </p>
 
-<!-- 02 EXPERIENCE -->
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-02-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/section-02-light.svg" />
-    <img alt="02 Experience" src="./assets/section-02-dark.svg" width="100%" />
-  </picture>
+<p align="center">
+  <a href="https://jpsr-portfolio-dev.vercel.app/projects">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
+      <img alt="03 Projects — View Project Archive" src="./assets/projects-dark.svg" width="100%" />
+    </picture>
+  </a>
 </p>
-
-**ML Intern** · **InTacht Labs** *(Remote)* &nbsp;·&nbsp; `May 2026 – Jul 2026`  
-Engineered **GenUI** with structured JSON streaming; fine-tuned LoRA-adapted **Mistral-7B** (`76% → 94%` structural accuracy, `850ms → 220ms` latency).
-
-**AI Model Trainer** · **Xoidlabs** *(Remote)* &nbsp;·&nbsp; `Feb 2026 – Apr 2026`  
-Annotated computer vision datasets at `98%+` accuracy for structured model development pipelines.
-
-<sub>**Education:** B.Tech in Mechanical Engineering · SGSITS, Indore (`2023 – Present`) &nbsp;·&nbsp; **Certs:** Mathematics for ML (Linear Algebra, Multivariable Calculus & PCA) — Imperial College London</sub>
-
-<br />
 
 <p align="center">
   <picture>
@@ -83,18 +105,13 @@ Annotated computer vision datasets at `98%+` accuracy for structured model devel
   </picture>
 </p>
 
-<!-- 03 PROJECTS -->
-<p align="left">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-03-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/section-03-light.svg" />
-    <img alt="03 Projects" src="./assets/section-03-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg" />
+    <img alt="04 Skills and Technologies" src="./assets/skills-dark.svg" width="100%" />
   </picture>
 </p>
-
-> Featured project cards are being curated — check **[jpsr-portfolio-dev.vercel.app/projects](https://jpsr-portfolio-dev.vercel.app/projects)** or browse the pinned repositories below.
-
-<br />
 
 <p align="center">
   <picture>
@@ -104,35 +121,7 @@ Annotated computer vision datasets at `98%+` accuracy for structured model devel
   </picture>
 </p>
 
-<!-- 04 SKILLS & TECHNOLOGIES -->
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-04-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/section-04-light.svg" />
-    <img alt="04 Skills & Technologies" src="./assets/section-04-dark.svg" width="100%" />
-  </picture>
-</p>
-
-| Domain | Stack |
-| :--- | :--- |
-| **`AI & ML`** | `Python` `PyTorch` `LoRA / Fine-Tuning` `PINNs` `Autograd` `NumPy` |
-| **`Inference`** | `vLLM` `Ollama` `LangChain` `Groq API` |
-| **`Robotics & Sim`** | `Robotics` `C++` `CMake` |
-| **`Systems`** | `Arch Linux` `Bash / Shell` `Docker` `Git` `GitHub` |
-| **`Web & Stack`** | `TypeScript` `JavaScript` `React` `Next.js` `Tailwind CSS` `Framer Motion` `HTML / CSS` |
-
-<br />
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hatch-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hatch-light.svg" />
-    <img alt="" src="./assets/hatch-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<!-- 05 GITHUB ACTIVITY -->
-<p align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/section-05-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/section-05-light.svg" />
@@ -148,8 +137,6 @@ Annotated computer vision datasets at `98%+` accuracy for structured model devel
   </picture>
 </p>
 
-<br />
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hatch-dark.svg" />
@@ -159,5 +146,11 @@ Annotated computer vision datasets at `98%+` accuracy for structured model devel
 </p>
 
 <p align="center">
-  <sub><code>built on Arch Linux</code> &nbsp;·&nbsp; matching monochrome design with <a href="https://jpsr-portfolio-dev.vercel.app"><strong>jpsr-portfolio-dev.vercel.app</strong></a> &nbsp;·&nbsp; <code>Indore, India · IST</code></sub>
+  <a href="mailto:jeetpratapsinghrajput.17122006@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-light.svg" />
+      <img alt="Contact — Let's build something." src="./assets/contact-dark.svg" width="100%" />
+    </picture>
+  </a>
 </p>

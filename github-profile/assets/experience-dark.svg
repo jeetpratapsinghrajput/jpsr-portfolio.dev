@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="456" viewBox="0 0 860 456" fill="none" role="img" aria-label="02 Experience">
+  
+  <g transform="translate(0, 0)">
+    <text x="0" y="20" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717a">02</text>
+    <text x="30" y="21" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.3" fill="#f4f4f5">Experience</text>
+    <line x1="136" y1="15.5" x2="760" y2="15.5" stroke="rgba(255,255,255,0.12)"/>
+    <text x="832" y="19" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">2 roles</text>
+    <text x="850" y="20" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717a">+</text>
+  </g>
+
+  <!-- InTacht Labs -->
+  <g transform="translate(0, 48)">
+    <rect x="0.5" y="0.5" width="859" height="150" rx="12" fill="#0c0c0e" stroke="rgba(255,255,255,0.12)"/>
+    <text x="24" y="32" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="600" fill="#f4f4f5">ML Intern <tspan fill="#71717a" font-weight="400">·</tspan> <tspan fill="#a1a1aa" font-weight="500">InTacht Labs</tspan></text>
+    <text x="836" y="32" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#71717a">May 2026 – Jul 2026</text>
+    <text x="24" y="50" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#71717a">Remote</text>
+    <line x1="24" y1="64" x2="24" y2="106" stroke="rgba(255,255,255,0.22)"/>
+    <line x1="24" y1="74" x2="34" y2="74" stroke="rgba(255,255,255,0.22)"/>
+    <text x="42" y="78" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#a1a1aa">Fine-tuned a LoRA-adapted Mistral-7B on 12,000+ JSON-to-UI pairs (76% → 94% held-out structural accuracy).</text>
+    <line x1="24" y1="98" x2="34" y2="98" stroke="rgba(255,255,255,0.22)"/>
+    <text x="42" y="102" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#a1a1aa">Engineered GenUI token-chunk streaming, cutting rendering latency from 850 ms to 220 ms.</text>
+    <rect x="24" y="118" width="84" height="21" rx="5" fill="#050505" stroke="rgba(255,255,255,0.12)"/>
+      <text x="66" y="132" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">Mistral-7B</text><rect x="114" y="118" width="43" height="21" rx="5" fill="#050505" stroke="rgba(255,255,255,0.12)"/>
+      <text x="135.5" y="132" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">LoRA</text><rect x="163" y="118" width="111" height="21" rx="5" fill="#050505" stroke="rgba(255,255,255,0.12)"/>
+      <text x="218.5" y="132" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">JSON Streaming</text><rect x="280" y="118" width="50" height="21" rx="5" fill="#050505" stroke="rgba(255,255,255,0.12)"/>
+      <text x="305" y="132" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">GenUI</text>
+  </g>
+
+  <!-- Xoidlabs -->
+  <g transform="translate(0, 212)">
+    <rect x="0.5" y="0.5" width="859" height="114" rx="12" fill="#0c0c0e" stroke="rgba(255,255,255,0.12)"/>
+    <text x="24" y="32" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="600" fill="#f4f4f5">AI Model Trainer <tspan fill="#71717a" font-weight="400">·</tspan> <tspan fill="#a1a1aa" font-weight="500">Xoidlabs</tspan></text>
+    <text x="836" y="32" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#71717a">Feb 2026 – Apr 2026</text>
+    <text x="24" y="50" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#71717a">Remote</text>
+    <text x="24" y="73" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" fill="#a1a1aa">Annotated computer vision datasets at 98%+ accuracy for structured model development pipelines.</text>
+    <rect x="24" y="84" width="118" height="21" rx="5" fill="#050505" stroke="rgba(255,255,255,0.12)"/>
+      <text x="83" y="98" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">Computer Vision</text><rect x="148" y="84" width="111" height="21" rx="5" fill="#050505" stroke="rgba(255,255,255,0.12)"/>
+      <text x="203.5" y="98" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">Data Pipelines</text><rect x="265" y="84" width="30" height="21" rx="5" fill="#050505" stroke="rgba(255,255,255,0.12)"/>
+      <text x="280" y="98" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">QA</text>
+  </g>
+
+  <!-- Education & Certs row -->
+  <g transform="translate(0, 340)">
+    <rect x="0.5" y="0.5" width="422" height="114" rx="12" fill="#0c0c0e" stroke="rgba(255,255,255,0.12)"/>
+    <text x="22" y="28" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#71717a">EDUCATION</text>
+    <text x="400" y="28" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#71717a">2023 – Present</text>
+    <text x="22" y="54" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#f4f4f5">B.Tech in Mechanical Engineering</text>
+    <text x="22" y="74" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" fill="#a1a1aa">SGSITS · Indore, India</text>
+    <text x="22" y="96" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#71717a">Focus: inference efficiency, PINNs, retrieval</text>
+  </g>
+  <g transform="translate(437, 340)">
+    <rect x="0.5" y="0.5" width="422" height="114" rx="12" fill="#0c0c0e" stroke="rgba(255,255,255,0.12)"/>
+    <text x="22" y="28" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#71717a">CERTIFICATIONS</text>
+    <text x="22" y="54" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#f4f4f5">Math for ML: Linear Algebra &amp; Multivariable Calculus</text>
+    <text x="22" y="70" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#71717a">Imperial College London · Coursera</text>
+    <text x="22" y="90" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#f4f4f5">Math for ML: PCA</text>
+    <text x="22" y="105" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#71717a">Imperial College London · Coursera</text>
+  </g>
+</svg>
