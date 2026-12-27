@@ -115,7 +115,7 @@ export const siteConfig = {
     snapshotTitle: "DEVELOPER SNAPSHOT",
     snapshot: [
       "Applied AI Engineer Intern · Indore, India",
-      "B.Tech Mechanical Engineering · SGSITS (2023 – Present)",
+      "B.Tech Mechanical Engineering · SGSITS (2024 – Present)",
       "Daily-drives Arch Linux & terminal-first workflows",
       "Interested in AI, ML, Robotics & open-source dev",
       "Tinkerer at heart — break, tweak, repair, ship",
@@ -152,7 +152,7 @@ export const siteConfig = {
     {
       institution: "Shri Govindram Seksaria Institute of Technology and Science (SGSITS)",
       degree: "B.Tech in Mechanical Engineering",
-      period: "2023 – Present",
+      period: "2024 – Present",
       location: "Indore, India",
       metric: "CGPA 6.47 / 10",
       notes: "Research interests: inference efficiency, physics-informed learning, retrieval systems.",
@@ -160,7 +160,11 @@ export const siteConfig = {
   ] satisfies EducationItem[],
   certifications: [
     {
-      title: "Mathematics for Machine Learning: Linear Algebra & Multivariable Calculus",
+      title: "Mathematics for Machine Learning: Linear Algebra",
+      issuer: "Imperial College London · Coursera",
+    },
+    {
+      title: "Mathematics for Machine Learning: Multivariable Calculus",
       issuer: "Imperial College London · Coursera",
     },
     {
