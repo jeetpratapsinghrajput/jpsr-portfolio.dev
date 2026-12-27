@@ -65,10 +65,11 @@ I moved off Windows years ago and daily-drive **Arch Linux** with a terminal-fir
   </picture>
 </p>
 
-| Role | Organization | Period | Highlights |
-| :--- | :--- | :--- | :--- |
-| **ML Intern** | **InTacht Labs** *(Remote)* | `May 2026 – Jul 2026` | Engineered **GenUI** with structured JSON streaming; fine-tuned LoRA-adapted **Mistral-7B** (`76% → 94%` accuracy, `850 ms → 220 ms` latency). |
-| **AI Model Trainer** | **Xoidlabs** *(Remote)* | `Feb 2026 – Apr 2026` | Annotated computer vision datasets at `98%+` accuracy for structured model development pipelines. |
+**ML Intern** · **InTacht Labs** *(Remote)* &nbsp;·&nbsp; `May 2026 – Jul 2026`  
+Engineered **GenUI** with structured JSON streaming; fine-tuned LoRA-adapted **Mistral-7B** (`76% → 94%` structural accuracy, `850ms → 220ms` latency).
+
+**AI Model Trainer** · **Xoidlabs** *(Remote)* &nbsp;·&nbsp; `Feb 2026 – Apr 2026`  
+Annotated computer vision datasets at `98%+` accuracy for structured model development pipelines.
 
 <sub>**Education:** B.Tech in Mechanical Engineering · SGSITS, Indore (`2023 – Present`) &nbsp;·&nbsp; **Certs:** Mathematics for ML (Linear Algebra, Multivariable Calculus & PCA) — Imperial College London</sub>
 
@@ -141,15 +142,9 @@ I moved off Windows years ago and daily-drive **Arch Linux** with a terminal-fir
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jeetpratapsinghrajput&show_icons=true&bg_color=0c0c0e&title_color=f4f4f5&text_color=a1a1aa&icon_color=71717a&border_color=27272a&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=jeetpratapsinghrajput&show_icons=true&bg_color=ffffff&title_color=0b0b0c&text_color=55555b&icon_color=787880&border_color=e4e4e7&border_radius=12" />
-    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=jeetpratapsinghrajput&show_icons=true&bg_color=0c0c0e&title_color=f4f4f5&text_color=a1a1aa&icon_color=71717a&border_color=27272a&border_radius=12" height="156" />
-  </picture>
-  &nbsp;
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jeetpratapsinghrajput&hide_border=false&border=27272a&border_radius=12&background=0c0c0e&ring=f4f4f5&fire=f4f4f5&currStreakNum=f4f4f5&sideNums=f4f4f5&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a&stroke=27272a" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=jeetpratapsinghrajput&hide_border=false&border=e4e4e7&border_radius=12&background=ffffff&ring=0b0b0c&fire=0b0b0c&currStreakNum=0b0b0c&sideNums=0b0b0c&currStreakLabel=55555b&sideLabels=55555b&dates=787880&stroke=e4e4e7" />
-    <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=jeetpratapsinghrajput&hide_border=false&border=27272a&border_radius=12&background=0c0c0e&ring=f4f4f5&fire=f4f4f5&currStreakNum=f4f4f5&sideNums=f4f4f5&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a&stroke=27272a" height="156" />
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=jeetpratapsinghrajput&hide_border=false&border=27272a&border_radius=12&background=0c0c0e&ring=f4f4f5&fire=f4f4f5&currStreakNum=f4f4f5&sideNums=f4f4f5&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a&stroke=27272a" width="460" />
   </picture>
 </p>
 
