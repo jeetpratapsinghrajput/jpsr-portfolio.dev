@@ -7,6 +7,7 @@ import { useTheme } from "next-themes";
 import {
   ArrowUpRight,
   Briefcase,
+  BookOpen,
   Check,
   Code2,
   Copy,
@@ -117,6 +118,18 @@ export function CommandPalette({
         keywords: "archive catalog all projects",
         run: () => {
           router.push("/projects");
+          onClose();
+        },
+      },
+      {
+        id: "nav-blog",
+        group: "Navigation",
+        label: "Blog",
+        subtitle: "/blog · Personal writing",
+        icon: <BookOpen className="size-4" />,
+        keywords: "blog articles writing linux arch journey posts",
+        run: () => {
+          router.push("/blog");
           onClose();
         },
       },

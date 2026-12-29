@@ -7,6 +7,7 @@ import { SiteShell } from "@/components/site-shell";
 import { HeroSection } from "@/components/hero-section";
 import { ExperienceSection } from "@/components/experience-section";
 import { ProjectCard } from "@/components/project-card";
+import { BlogCard } from "@/components/blog-card";
 import { SkillsSection } from "@/components/skills-section";
 import { GitHubHeatmap } from "@/components/github-heatmap";
 import { CopyButton } from "@/components/copy-button";
@@ -139,6 +140,21 @@ export default function HomePage() {
           <Suspense fallback={<HeatmapSkeleton />}>
             <GitHubActivitySection />
           </Suspense>
+        </Reveal>
+      </section>
+
+      {/* 06 Blog */}
+      <section id="blog" className="mt-16 scroll-mt-24 sm:mt-20">
+        <SectionHeader index="06" title="Blog" />
+        <Reveal>
+          <BlogCard />
+        </Reveal>
+        <Reveal delay={0.12} className="mt-6 flex justify-center">
+          <Magnetic strength={0.16}>
+            <Link href="/blog" className="group inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] px-5 py-2.5 font-mono text-xs text-[var(--fg-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--fg)]">
+              View all posts <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
+            </Link>
+          </Magnetic>
         </Reveal>
       </section>
 

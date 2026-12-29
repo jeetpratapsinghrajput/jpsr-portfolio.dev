@@ -27,7 +27,7 @@ export function Navbar({
   const [scrolled, setScrolled] = React.useState(false);
   const [mobileOpen, setMobileOpen] = React.useState(false);
 
-  const displayedActive = pathname !== "/" ? "Projects" : activeSection;
+  const displayedActive = pathname?.startsWith("/blog") ? "Blog" : pathname?.startsWith("/projects") ? "Projects" : activeSection;
 
   React.useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 18);
@@ -123,7 +123,7 @@ export function Navbar({
         </Link>
 
         {/* Center Nav Links */}
-        <div className="hidden items-center gap-0.5 sm:flex">
+        <div className="hidden items-center gap-0.5 md:flex">
           {siteConfig.nav.map((item) => {
             const isActive = displayedActive === item.label;
             return (
@@ -210,7 +210,7 @@ export function Navbar({
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label="Toggle menu"
             aria-expanded={mobileOpen}
-            className="inline-flex size-9 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-subtle)]/70 text-[var(--fg-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--fg)] sm:hidden cursor-pointer"
+            className="inline-flex size-9 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-subtle)]/70 text-[var(--fg-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--fg)] md:hidden cursor-pointer"
           >
             {mobileOpen ? (
               <X className="size-3.5" />
@@ -229,7 +229,7 @@ export function Navbar({
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.98 }}
             transition={{ duration: 0.18 }}
-            className="mx-auto mt-2 max-w-[760px] rounded-2xl border border-[var(--border)] bg-[var(--pill-bg)] p-2 backdrop-blur-xl sm:hidden"
+            className="mx-auto mt-2 max-w-[760px] rounded-2xl border border-[var(--border)] bg-[var(--pill-bg)] p-2 backdrop-blur-xl md:hidden"
           >
             <div className="flex flex-col gap-0.5">
               {siteConfig.nav.map((item) => (
