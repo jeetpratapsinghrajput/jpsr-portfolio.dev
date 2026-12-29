@@ -172,6 +172,8 @@ export const siteConfig = {
       issuer: "Imperial College London · Coursera",
     },
   ] satisfies CertificationItem[],
+  // Set to true when the project showcase is ready to publish.
+  showProjects: false,
   projects: [
     {
       id: "project-slot-01",

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
+import { siteConfig } from "@/data/site";
 import { SiteShell } from "@/components/site-shell";
 import { ProjectsArchiveClient } from "@/components/projects-archive-client";
 
@@ -11,6 +13,8 @@ export const metadata: Metadata = {
 };
 
 export default function ProjectsPage() {
+  if (!siteConfig.showProjects) redirect("/");
+
   return (
     <SiteShell>
       <ProjectsArchiveClient />

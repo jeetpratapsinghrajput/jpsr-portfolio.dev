@@ -27,6 +27,7 @@ export function Navbar({
   const [scrolled, setScrolled] = React.useState(false);
   const [mobileOpen, setMobileOpen] = React.useState(false);
 
+  const navItems = siteConfig.nav.filter((item) => siteConfig.showProjects || item.label !== "Projects");
   const displayedActive = pathname?.startsWith("/blog") ? "Blog" : pathname?.startsWith("/projects") ? "Projects" : activeSection;
 
   React.useEffect(() => {
@@ -39,7 +40,7 @@ export function Navbar({
   React.useEffect(() => {
     if (pathname !== "/") return;
 
-    const ids = ["about", "experience", "projects", "contact"];
+    const ids = ["about", "experience", ...(siteConfig.showProjects ? ["projects"] : []), "contact"];
     const elements = ids
       .map((id) => document.getElementById(id))
       .filter((el): el is HTMLElement => Boolean(el));
@@ -124,7 +125,7 @@ export function Navbar({
 
         {/* Center Nav Links */}
         <div className="hidden items-center gap-0.5 md:flex">
-          {siteConfig.nav.map((item) => {
+          {navItems.map((item) => {
             const isActive = displayedActive === item.label;
             return (
               <Link
@@ -232,7 +233,7 @@ export function Navbar({
             className="mx-auto mt-2 max-w-[760px] rounded-2xl border border-[var(--border)] bg-[var(--pill-bg)] p-2 backdrop-blur-xl md:hidden"
           >
             <div className="flex flex-col gap-0.5">
-              {siteConfig.nav.map((item) => (
+              {navItems.map((item) => (
                 <Link
                   key={item.label}
                   href={item.href}
@@ -245,13 +246,15 @@ export function Navbar({
                   {item.label}
                 </Link>
               ))}
-              <Link
-                href="/projects"
-                onClick={() => setMobileOpen(false)}
-                className="rounded-xl px-3.5 py-2.5 text-sm font-medium text-[var(--fg-muted)] transition-colors hover:bg-[var(--bg-subtle)] hover:text-[var(--fg)]"
-              >
-                Project Archive
-              </Link>
+              {siteConfig.showProjects && (
+                <Link
+                  href="/projects"
+                  onClick={() => setMobileOpen(false)}
+                  className="rounded-xl px-3.5 py-2.5 text-sm font-medium text-[var(--fg-muted)] transition-colors hover:bg-[var(--bg-subtle)] hover:text-[var(--fg)]"
+                >
+                  Project Archive
+                </Link>
+              )}
             </div>
           </motion.div>
         )}

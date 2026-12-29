@@ -12,12 +12,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
-    {
-      url: `${siteConfig.url}/projects`,
-      lastModified: LAST_UPDATED,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
+    ...(siteConfig.showProjects ? [
+      {
+        url: `${siteConfig.url}/projects`,
+        lastModified: LAST_UPDATED,
+        changeFrequency: "weekly" as const,
+        priority: 0.8,
+      },
+    ] : []),
     {
       url: `${siteConfig.url}/blog`,
       lastModified: new Date(blogPosts[0].date),

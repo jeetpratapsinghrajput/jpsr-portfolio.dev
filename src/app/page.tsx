@@ -95,33 +95,35 @@ export default function HomePage() {
       </div>
 
       {/* 03 Projects */}
-      <section id="projects" className="mt-16 scroll-mt-24 sm:mt-20">
-        <SectionHeader
-          index="03"
-          title="Projects"
-          meta="placeholders ready"
-        />
+      {siteConfig.showProjects && (
+        <section id="projects" className="mt-16 scroll-mt-24 sm:mt-20">
+          <SectionHeader
+            index="03"
+            title="Projects"
+            meta="placeholders ready"
+          />
 
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-          {featuredProjects.map((project, idx) => (
-            <Reveal key={project.id} delay={idx * 0.06} className="h-full">
-              <ProjectCard project={project} />
-            </Reveal>
-          ))}
-        </div>
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+            {featuredProjects.map((project, idx) => (
+              <Reveal key={project.id} delay={idx * 0.06} className="h-full">
+                <ProjectCard project={project} />
+              </Reveal>
+            ))}
+          </div>
 
-        <Reveal delay={0.16} className="mt-7 flex justify-center">
-          <Magnetic strength={0.16}>
-            <Link
-              href="/projects"
-              className="group inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] px-5 py-2.5 font-mono text-xs text-[var(--fg-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--fg)]"
-            >
-              View Project Archive
-              <ArrowRight className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
-            </Link>
-          </Magnetic>
-        </Reveal>
-      </section>
+          <Reveal delay={0.16} className="mt-7 flex justify-center">
+            <Magnetic strength={0.16}>
+              <Link
+                href="/projects"
+                className="group inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] px-5 py-2.5 font-mono text-xs text-[var(--fg-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--fg)]"
+              >
+                View Project Archive
+                <ArrowRight className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
+              </Link>
+            </Magnetic>
+          </Reveal>
+        </section>
+      )}
 
       {/* 04 Skills & Technologies */}
       <Reveal className="mt-16 sm:mt-20">
@@ -131,7 +133,7 @@ export default function HomePage() {
       {/* 05 GitHub Activity */}
       <section id="github" className="mt-16 scroll-mt-24 sm:mt-20">
         <SectionHeader
-          index="05"
+          index={siteConfig.showProjects ? "05" : "04"}
           title="GitHub Activity"
           meta={`@${siteConfig.github.username}`}
         />
@@ -145,7 +147,7 @@ export default function HomePage() {
 
       {/* 06 Blog */}
       <section id="blog" className="mt-16 scroll-mt-24 sm:mt-20">
-        <SectionHeader index="06" title="Blog" />
+        <SectionHeader index={siteConfig.showProjects ? "06" : "05"} title="Blog" />
         <Reveal>
           <BlogCard />
         </Reveal>

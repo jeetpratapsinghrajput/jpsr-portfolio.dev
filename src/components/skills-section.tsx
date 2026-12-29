@@ -30,7 +30,7 @@ export function SkillsSection() {
   return (
     <section id="skills" className="scroll-mt-24">
       <SectionHeader
-        index="04"
+        index={siteConfig.showProjects ? "04" : "03"}
         title="Skills & Technologies"
         meta={`${filtered.length} shown`}
       />

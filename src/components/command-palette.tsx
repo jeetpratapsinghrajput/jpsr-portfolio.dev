@@ -96,31 +96,33 @@ export function CommandPalette({
           onClose();
         },
       },
-      {
-        id: "nav-projects",
-        group: "Navigation",
-        label: "Projects",
-        subtitle: "03 · Featured showcase",
-        shortcut: "P",
-        icon: <FolderGit2 className="size-4" />,
-        keywords: "projects showcase builds",
-        run: () => {
-          router.push("/#projects");
-          onClose();
+      ...(siteConfig.showProjects ? [
+        {
+          id: "nav-projects",
+          group: "Navigation" as const,
+          label: "Projects",
+          subtitle: "03 · Featured showcase",
+          shortcut: "P",
+          icon: <FolderGit2 className="size-4" />,
+          keywords: "projects showcase builds",
+          run: () => {
+            router.push("/#projects");
+            onClose();
+          },
         },
-      },
-      {
-        id: "nav-archive",
-        group: "Navigation",
-        label: "Project Archive",
-        subtitle: "/projects · Full catalog",
-        icon: <ArrowUpRight className="size-4" />,
-        keywords: "archive catalog all projects",
-        run: () => {
-          router.push("/projects");
-          onClose();
+        {
+          id: "nav-archive",
+          group: "Navigation" as const,
+          label: "Project Archive",
+          subtitle: "/projects · Full catalog",
+          icon: <ArrowUpRight className="size-4" />,
+          keywords: "archive catalog all projects",
+          run: () => {
+            router.push("/projects");
+            onClose();
+          },
         },
-      },
+      ] : []),
       {
         id: "nav-blog",
         group: "Navigation",
@@ -137,7 +139,7 @@ export function CommandPalette({
         id: "nav-skills",
         group: "Navigation",
         label: "Skills & Technologies",
-        subtitle: "04 · Stack & tools",
+        subtitle: `${siteConfig.showProjects ? "04" : "03"} · Stack & tools`,
         shortcut: "S",
         icon: <Code2 className="size-4" />,
         keywords: "skills tech python pytorch linux vllm robotics",

@@ -164,11 +164,11 @@ export function HeroSection() {
         >
           <Magnetic strength={0.18}>
             <Link
-              href="#projects"
+              href={siteConfig.showProjects ? "#projects" : "#experience"}
               onClick={() => playTick(580, 0.018)}
               className="group inline-flex h-10 items-center gap-2 rounded-full bg-[var(--accent-cta-bg)] px-5 text-xs font-semibold text-[var(--accent-cta-fg)] transition-transform active:scale-[0.97]"
             >
-              See My Work
+              {siteConfig.showProjects ? "See My Work" : "View Experience"}
               <ArrowDownRight className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
             </Link>
           </Magnetic>

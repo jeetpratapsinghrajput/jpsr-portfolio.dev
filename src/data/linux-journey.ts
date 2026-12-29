@@ -37,7 +37,7 @@ Dude, they looked cool in YouTube videos.
 
 There wasn't some sophisticated technical reason behind every switch. Sometimes, I'd see someone's beautiful desktop setup and immediately want something similar on my machine.
 
-For those unfamiliar with Linux, Linux itself is technically a kernel — the core that manages hardware and system resources. Distributions like Ubuntu and Arch build a complete, usable operating system around it, each with its own software, update policy and interface.
+For those unfamiliar with Linux, distributions are essentially different operating systems built around the Linux kernel. They come with different software, configurations, update mechanisms and default interfaces.
 
 Think of them as different cars built around the same underlying engine technology.
 
@@ -52,7 +52,9 @@ But honestly, I don't regret it. Experimenting with different distributions help
   {
     id: "i-use-arch", title: "I Use Arch, BTW", blocks: paragraphs(`I've been using Arch Linux for the past two years.
 
-Even my fascination with Arch was partly influenced by those ridiculously beautiful Hyprland customizations on the internet. Hyprland automatically arranges your windows into tiles and lets you customize how your desktop behaves. The animations, transparent windows and custom status bars looked amazing.
+Even my fascination with Arch was partly influenced by those ridiculously beautiful Hyprland customizations on the internet.
+
+The animations, transparent windows, tiling layouts, custom status bars and whatnot. Everything looked amazing.
 
 But eventually, it became a bit too much for me.
 
@@ -60,9 +62,9 @@ So, after exploring all those customization possibilities, I'm finally settled o
 
 It's minimal, clean, and I genuinely like it.
 
-And before some Arch purist asks, yes, I used archinstall, the guided installer. XD
+And before some Arch purist asks, yes, I used archinstall. XD
 
-Performance and control are two of my biggest reasons for sticking with Linux. Arch gives me a minimal starting point, and I get to decide what goes on my machine. My setup has Pacman for the official software repositories and Yay for the AUR, where the community shares package-building recipes. Installing software is one of the things I appreciate about Arch.
+What I appreciate about Arch is that it gives me the freedom to decide what I want on my system. I get access to relatively recent software, a great package ecosystem, extensive documentation and plenty of customization options.
 
 But that doesn't mean I spend my entire day configuring my desktop.
 
@@ -74,7 +76,7 @@ Having the freedom to customize everything doesn't mean you necessarily have to.
     id: "breaking-shit", title: "Breaking Shit and Learning From It", blocks: [
       ...paragraphs(`My Linux journey hasn't been smooth at all.
 
-I've encountered GRUB errors, messed up bootloaders, lost data and broken my system so many times. If you're wondering what a bootloader is, it's the software that helps load your operating system when you turn on your computer. Mess that up, and getting back into your system becomes a whole different adventure.
+I've encountered GRUB errors, messed up bootloaders, lost data and broken my system so many times.
 
 The irony is that I hated Windows because of its crashes and errors, only to switch to an operating system where I sometimes introduced the errors myself.
 
@@ -82,7 +84,11 @@ Lol.`),
       { kind: "meme", variant: "bootloader" },
       ...paragraphs(`But there's something valuable about going through those experiences.
 
-When something breaks, you experiment, search for solutions and try different approaches. Sometimes, you break another thing while trying to fix the first thing. That's part of the process.
+Every time something breaks, you have an opportunity to understand why it broke. You experiment, search for solutions, try different approaches and eventually figure something out.
+
+Sometimes, you break another thing while trying to fix the first thing.
+
+That's part of the process.
 
 One thing Linux has taught me is that you need to grind a lot to become a better version of yourself. There are going to be countless hit-and-trial attempts before you actually get good at something.
 
@@ -106,9 +112,7 @@ Sometimes it does exactly what you want. Sometimes it throws an error and humble
 
 Technically, there are several layers between your terminal and the actual hardware. But the experience of interacting with your computer through commands feels different.
 
-My terminal setup is pretty simple: Bash to interpret my commands, Starship for the prompt, Fastfetch to show system information and ripgrep for searching through text or code. Nothing particularly fancy, but I like it.
-
-I can install software, inspect what my system is doing or run development tools without going through a bunch of graphical menus.
+Installing applications, managing files, running development tools, checking system information and troubleshooting issues — so many things can be accomplished without navigating through multiple graphical menus.
 
 And no, I'm not against graphical applications.
 
@@ -121,9 +125,13 @@ I simply love having the option to interact with my machine in a more explicit a
   {
     id: "developer-life", title: "My Life as a Developer on Linux", blocks: paragraphs(`As someone pursuing Applied AI Engineering, Linux fits quite naturally into my development workflow.
 
-My setup includes VS Code and Codex for development, Git for version control, uv for Python environments and Docker for running applications in containers. I also have CUDA and cuDNN installed for NVIDIA GPU workloads, which are especially relevant to what I'm studying.
+My current setup includes VS Code, Git, Docker, Python development tools, CUDA, cuDNN, UV, Codex and several other applications.
 
-I'm still learning how to build and deploy AI applications properly, and being comfortable with Linux helps. It's one less unfamiliar thing to deal with when a project eventually has to run on a Linux server instead of my laptop.
+A lot of the tools involved in software development, AI engineering, cloud infrastructure and production deployments work naturally within the Linux ecosystem.
+
+Whether you're running Python applications, managing dependencies, experimenting with AI models, working with containers or connecting to remote servers, Linux provides a comfortable environment for these workflows.
+
+And considering how commonly Linux is used in servers and cloud infrastructure, becoming comfortable with it can be genuinely useful for a developer.
 
 But using Linux doesn't automatically make you a good programmer.
 
@@ -151,19 +159,31 @@ My biggest gaming achievement? Getting a ported build of GTA VI running on my RT
       bold("20+ raw FPS and around 60 FPS with 3× frame generation."),
       ...paragraphs(`On a fucking 3050 Ti. XD
 
-These are figures from my own setup and the ported build I tried, not a controlled benchmark or a claim that the game has official Linux support. Generated frames aren't the same as natively rendered frames, but considering my hardware, I was pretty happy with what I managed to achieve.
+Obviously, generated frames aren't the same as natively rendered frames, but considering my hardware, I was pretty happy with what I managed to achieve.
 
-Steam's Proton and Wine let many Windows games run on Linux through compatibility layers. Lutris helps manage games from different sources. That's a big reason gaming on Linux is even an option for me now.
+Gaming on Linux has come a long way, thanks to technologies like Proton, Wine and tools like Lutris.
 
 Of course, not every game works flawlessly. Certain anti-cheat systems, launchers and compatibility issues can still ruin your day.
 
-You don't need to be a programmer to enjoy Linux. Sometimes, you just want to play GTA and enjoy your evening. And yes, Linux can do that too.`),
+But gaming was once one of my biggest reasons for keeping Windows installed. Now, it isn't.
+
+And apart from gaming, I can manage my college work, entertainment, communication and pretty much everything else on Linux.
+
+You don't need to be a programmer to enjoy Linux. You don't even need to spend your entire day in a terminal.
+
+Sometimes, you just want to play GTA and enjoy your evening.
+
+And yes, Linux can do that too.`),
     ],
   },
   {
-    id: "divorce-with-windows", title: "My Divorce With Windows", blocks: paragraphs(`For years, I was dual-booting, meaning I had both Windows and Linux installed and could choose which one to start. Gaming, Microsoft Office, college requirements and software compatibility were legitimate reasons to keep Windows around.
+    id: "divorce-with-windows", title: "My Divorce With Windows", blocks: paragraphs(`For years, I kept Windows alongside Linux.
 
-But over time, that list kept getting shorter.
+Gaming, Microsoft Office, college requirements, proprietary software, compatibility issues — there was always some reason to keep Windows around.
+
+And to be fair, those were legitimate reasons.
+
+But over time, I realized that I could accomplish almost everything I needed on Linux.
 
 Gaming? Sorted.
 
@@ -175,7 +195,9 @@ Microsoft Office?
 
 Fuck it.
 
-After roughly eight years of dual-booting, it's just Arch Linux now.
+After roughly eight years of dual-booting, I'm no longer using Windows.
+
+It's just Arch Linux now.
 
 I'm not saying everyone should uninstall Windows. There are plenty of people whose work genuinely depends on Windows-exclusive applications.
 
@@ -188,14 +210,18 @@ And honestly, I'm quite happy with that.`),
       ...paragraphs(`As much as I love Linux, I'm not going to pretend that it's flawless.
 
 There are still a few things that frustrate me:`),
-      { kind: "list", items: ["NVIDIA driver compatibility.", "Occasional Wayland-related issues (Wayland is the protocol used by many modern Linux desktops to handle graphics and input).", "The lack of native Linux versions of certain applications.", "Compatibility problems with some proprietary software."] },
+      { kind: "list", items: ["NVIDIA driver compatibility.", "Occasional Wayland-related issues.", "The lack of native Linux versions of certain applications.", "Compatibility problems with some proprietary software."] },
       ...paragraphs(`These things can be annoying, especially when you just want to get something done.
 
 But troubleshooting has become considerably easier with AI.
 
 Back when I started, finding solutions meant searching through forums, articles and YouTube videos.
 
-Now, I can give an AI assistant an error message, ask what it means and explore possible solutions. But don't blindly execute its commands. Especially anything involving your disks, bootloader or administrator privileges.
+Now, I can provide an error message to an AI assistant, understand what might be causing it and explore possible solutions.
+
+That doesn't mean you should blindly execute whatever commands AI gives you.
+
+Especially when those commands involve your disks, bootloader or root privileges.
 
 AI can be confidently wrong.
 
@@ -214,7 +240,15 @@ I haven't used macOS as my daily development environment, though, so I'm not goi
 
 Here's how I personally see these operating systems.`),
       { kind: "comparison" },
-      ...paragraphs(`I can see why someone would choose any of these. I like being able to shape my system around what I need, and I appreciate the open-source philosophy behind so much of the Linux ecosystem. People around the world can study, improve and contribute to the software I use every day. That's pretty cool.
+      ...paragraphs(`Windows makes sense for people who prioritize software and gaming compatibility.
+
+macOS makes sense for people who want a polished, tightly integrated computing experience.
+
+Linux makes sense for people who value customization, control, transparency and the flexibility to build their own computing environment.
+
+Personally, I love the performance, the control, the terminal, the developer experience and the open-source philosophy.
+
+There's something genuinely cool about using software that people around the world can study, improve and contribute to.
 
 And if I'm being completely honest, there's also something cool about using an operating system that most people around me don't.
 
@@ -233,7 +267,7 @@ You don't need to understand kernels, filesystems, bootloaders or complex termin
 
 You don't even need to uninstall Windows.
 
-Try Linux in a virtual machine (like running another computer inside your existing one) or a live USB that lets you try a distribution without installing it. Experiment with Ubuntu, Mint, Fedora or whatever catches your interest.
+Try Linux in a virtual machine or boot it from a live USB. Experiment with Ubuntu, Mint, Fedora or whatever catches your interest.
 
 Explore things. Ask questions. Read documentation. Make mistakes in a safe environment.
 
